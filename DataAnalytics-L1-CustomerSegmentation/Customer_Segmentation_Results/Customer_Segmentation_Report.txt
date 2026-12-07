@@ -1,0 +1,22 @@
+CUSTOMER SEGMENTATION ANALYSIS REPORT
+=============================================
+
+Total Customers: 200
+Number of Clusters: 5
+Silhouette Score: 0.555
+
+CUSTOMER CLUSTER SUMMARY
+           Age  Annual Income  Spending Score  Number of Customers
+Cluster                                                           
+0        42.72          55.30           49.52                   81
+1        32.69          86.54           82.13                   39
+2        25.27          25.73           79.36                   22
+3        41.11          88.20           17.11                   35
+4        45.22          26.30           20.91                   23
+
+BUSINESS RECOMMENDATIONS
+1. Offer discounts to low-spending customers.
+2. Provide loyalty rewards to high-spending customers.
+3. Create personalized marketing campaigns.
+4. Identify customer groups based on income and spending.
+5. Improve customer retention through targeted offers.
