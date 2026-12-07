@@ -1,0 +1,15 @@
+RETAIL SALES EDA SUMMARY
+========================================
+
+Total Records: 1000
+Total Sales: 456000.00
+Average Sales: 456.00
+Maximum Sales: 2000.00
+Minimum Sales: 25.00
+Best Sales Month: 2023-05
+Best Category: Electronics
+
+Business Recommendations:
+1. Maintain stock of high-selling products.
+2. Provide offers during low-sales periods.
+3. Improve customer marketing strategies.
