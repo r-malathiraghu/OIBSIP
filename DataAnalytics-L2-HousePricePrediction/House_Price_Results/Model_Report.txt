@@ -1,0 +1,9 @@
+HOUSE PRICE PREDICTION REPORT
+=============================
+Dataset records: 545
+Training records: 436
+Testing records: 109
+Mean Absolute Error: 970043.40
+Mean Squared Error: 1754318687330.66
+Root Mean Squared Error: 1324506.96
+R2 Score: 0.6529
