@@ -1,0 +1,10 @@
+HOUSE PRICE PREDICTION USING LINEAR REGRESSION
+=======================================================
+Dataset shape: (545, 13)
+Target column: price
+Training samples: 436
+Testing samples: 109
+MAE: 970043.40
+MSE: 1754318687330.67
+RMSE: 1324506.96
+R2 Score: 0.6529
