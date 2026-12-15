@@ -1,0 +1,26 @@
+RETAIL SALES EDA SUMMARY REPORT
+==================================================
+
+Total Records: 1000
+Total Sales: Rs. 456,000.00
+Average Sales: Rs. 456.00
+Maximum Transaction: Rs. 2,000.00
+Minimum Transaction: Rs. 25.00
+
+Best Sales Month: 2023-05
+Lowest Sales Month: 2024-01
+Highest Revenue Category: Electronics
+Highest Quantity Category: Clothing
+Most Common Gender: Female
+Most Common Age Group: 46-60
+
+BUSINESS RECOMMENDATIONS
+----------------------------------------
+1. Maintain sufficient inventory for Electronics, which generated the highest revenue.
+2. Focus on Clothing because it recorded the highest quantity sold.
+3. Plan promotional campaigns during lower-sales periods to encourage customer purchases.
+4. Use customer age and gender insights to develop suitable marketing strategies.
+5. Monitor monthly and quarterly sales regularly to identify changes in business performance.
+
+DATASET LIMITATION
+Individual product names are not available in the dataset. Therefore, top 10 individual products cannot be identified.
